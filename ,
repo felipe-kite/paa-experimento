@@ -1,0 +1,13 @@
+5) Cálculo da Mediana Salarial em uma Pesquisa de Mercado
+
+Contexto:
+Uma empresa de consultoria precisa calcular rapidamente a mediana salarial de funcionários de diferentes setores para relatórios de equidade. A base de dados pode ter de 10³ até 10⁶ salários.
+
+
+Problema:
+Encontrar a mediana (⌊n/2⌋-ésimo menor salário) a partir de um vetor de salários.
+
+
+Algoritmos a comparar:
+5.1) Ordenar todos os salários e acessar diretamente o elemento do meio — tempo O(n log n).
+5.2) Usar o algoritmo QuickSelect (particionamento recursivo semelhante ao QuickSort), que no caso médio roda em O(n).

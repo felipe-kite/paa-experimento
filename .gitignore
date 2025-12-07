@@ -1,0 +1,17 @@
+# Binários compilados
+benchmark
+*.o
+*.out
+*.exe
+
+# Dados gerados
+benchmark_data/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
